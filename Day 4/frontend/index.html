@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Murf TTS Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h2>Murf Text-to-Speech (AI Voice)</h2>
+        <form id="ttsForm">
+            <input type="text" id="textInput" placeholder="Apna text yaha likhiye..." required />
+            <button type="submit">Audio Suno</button>
+        </form>
+        <div id="status"></div>
+        <div id="audioSection" style="display: none;">
+            <audio id="audioPlayer" controls></audio>
+        </div>
+    </div>
+
+    <!-- Echo Bot Section -->
+    <section id="echo-bot">
+        <h1>Echo Bot</h1>
+        <div>
+            <button id="startRecBtn">Start Recording</button>
+            <button id="stopRecBtn" disabled>Stop Recording</button>
+        </div>
+        <div id="recordedAudioContainer" style="margin-top: 15px; display: none;">
+            <h3>Recorded Audio Playback:</h3>
+            <audio id="recordedAudio" controls></audio>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Voice Agent</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h2>Murf Text-to-Speech (AI Voice)</h2>
+        <form id="ttsForm">
+            <input type="text" id="textInput" placeholder="Type text here..." required />
+            <button type="submit">Generate Audio</button>
+        </form>
+        <div id="status"></div>
+        <div id="audioSection" style="display: none;">
+            <audio id="audioPlayer" controls></audio>
+        </div>
+    </div>
+
+    <section id="echo-bot">
+        <h1>Echo Bot</h1>
+        <div>
+            <button id="startRecBtn">Start Recording</button>
+            <button id="stopRecBtn" disabled>Stop Recording</button>
+            <button id="uploadRecBtn" disabled>Upload & Transcribe</button>
+        </div>
+        <div id="recordedAudioContainer" style="margin-top: 15px; display: none;">
+            <audio id="recordedAudio" controls></audio>
+        </div>
+        <div id="uploadStatus"></div>
+    </section>
+
+    <section id="transcription-section">
+        <h1>Transcription Result</h1>
+        <div id="transcriptionStatus"></div>
+        <textarea id="transcriptionText" rows="6" cols="50" readonly aria-label="Transcription Result"></textarea>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

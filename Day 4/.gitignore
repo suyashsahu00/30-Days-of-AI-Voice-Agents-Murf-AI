@@ -1,0 +1,41 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment folders
+venv/
+.env/
+env/
+ENV/
+
+# Environment variables and secrets
+*.env
+.env
+
+# Uvicorn/debug logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+*.sw?
+
+# Python package folders
+dist/
+build/
+*.egg-info/
+
+# Static audio files generated or downloaded (if any)
+backend/static/audio/
+
+# Node_modules (if any JS dependencies)
+node_modules/
+
+# Frontend build or cache (if you have any)
+dist/

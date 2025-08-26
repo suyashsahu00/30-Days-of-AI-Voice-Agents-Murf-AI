@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Agent – Day 12 UI Revamp</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Talk to Your AI Agent</h1>
+      <span id="sessionId" class="session-info"></span>
+    </header>
+    <div class="chat-history" id="chatHistory"></div>
+    <div class="controls">
+      <button id="recordBtn" class="record-btn">
+        <span class="mic-icon"></span> Start Talking
+      </button>
+    </div>
+    <div class="status" id="status"></div>
+    <audio id="audioPlayback" style="display:none;"></audio>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

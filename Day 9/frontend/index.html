@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>AI Voice Agent - Day 9 Full Pipeline</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="container">
+
+    <h2>Murf Text-to-Speech (Manual)</h2>
+    <form id="ttsForm">
+        <input type="text" id="textInput" placeholder="Type text here..." required/>
+        <button type="submit">Generate Audio</button>
+    </form>
+    <div id="status"></div>
+    <div id="audioSection" style="display:none;">
+        <audio id="audioPlayer" controls></audio>
+    </div>
+
+    <h2>Echo Bot v1 (Playback Recorded Voice)</h2>
+    <button id="startRecBtn">Start Recording</button>
+    <button id="stopRecBtn" disabled>Stop Recording</button>
+    <button id="uploadRecBtn" disabled>Upload Recording</button>
+    <div id="recordedAudioContainer" style="display:none;">
+        <audio id="recordedAudio" controls></audio>
+    </div>
+    <div id="uploadStatus"></div>
+
+    <h2>Transcription Result (AssemblyAI)</h2>
+    <div id="transcriptionStatus"></div>
+    <label for="transcriptionText">Transcription</label>
+    <textarea id="transcriptionText" rows="4" cols="40" readonly></textarea>
+
+
+    <h2>Echo Bot v2 (Murf Voice Repeat!)</h2>
+    <button id="echoMurfBtn" disabled>Echo with Murf Voice</button>
+    <div id="echoMurfStatus"></div>
+    <div id="echoAudioContainer" style="display:none;">
+        <audio id="echoAudio" controls></audio>
+    </div>
+
+    <h2>Day 9: Talk to the LLM with your voice!</h2>
+    <button id="startLLMRecBtn">Start Recording</button>
+    <button id="stopLLMRecBtn" disabled>Stop Recording</button>
+    <div id="llmResponseStatus"></div>
+    <div id="llmResponseAudioContainer" style="display:none;">
+    <audio id="llmResponseAudio" controls></audio>
+    </div>
+    <label for="llmResponseTranscription" style="font-weight: 500;">LLM Response Transcript:</label>
+    <textarea id="llmResponseTranscription" rows="4" cols="40" readonly placeholder="Gemini + Murf reply "></textarea>
+
+    </div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+#echo-bot {
+	margin-top: 40px;
+	padding-top: 20px;
+	border-top: 2px solid #eee;
+}
+#echo-bot button {
+	font-size: 16px;
+	padding: 10px 20px;
+	margin-right: 10px;
+	border-radius: 6px;
+	border: none;
+	cursor: pointer;
+	background-color: #4175f4;
+	color: white;
+	transition: background-color 0.3s ease;
+}
+#echo-bot button:disabled {
+	background-color: #aaa;
+	cursor: not-allowed;
+}
+#echo-bot button:hover:not(:disabled) {
+	background-color: #365ec7;
+}
+#uploadStatus {
+	margin-top: 10px;
+	color: #086b2f;
+}
